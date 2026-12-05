@@ -78,11 +78,12 @@ web_modules/
 .env.test
 .env.production
 node_modules/
-.env
+
 .env.*
 !.env.examplenode_modules/
 
 !.env.example
+
 
 public/temp/node_modules/
 public/temp/.env
