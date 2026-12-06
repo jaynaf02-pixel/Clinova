@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Clinova | AI Assistant</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <h2>Clinova</h2>
+            <p>Your Health Companion</p>
+        </div>
+
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="records.html">Medical Records</a>
+            <a href="assistant.html" class="active">AI Assistant</a>
+            <a href="profile.html">My Profile</a>
+        </nav>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <h3>AI Health Assistant</h3>
+            <p>Welcome, Patient!</p>
+        </header>
+
+
+        <section class="page-heading">
+
+            <h1>Your AI Health Assistant</h1>
+
+            <p>
+                Ask questions and get help understanding general
+                health information.
+            </p>
+
+        </section>
+
+
+        <!-- Chat Section -->
+        <section class="chat-container">
+
+            <div class="chat-header">
+
+                <div>
+                    <h2>Clinova Assistant</h2>
+                    <p>Here to help you understand health information</p>
+                </div>
+
+                <span class="online-status">AI via secure backend</span>
+
+            </div>
+
+
+            <!-- Chat Messages -->
+            <div class="chat-messages" id="chatMessages">
+
+                <div class="message assistant-message">
+
+                    <div class="message-content">
+
+                        <strong>Clinova Assistant</strong>
+
+                        <p>
+                            Hello! Welcome to Clinova.
+                            You can ask me general questions about
+                            health information, medical reports,
+                            and healthcare terminology.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Suggested Questions -->
+            <div class="suggested-questions">
+
+                <p>Try asking:</p>
+
+                <button class="suggestion">
+                    What is a CBC test?
+                </button>
+
+                <button class="suggestion">
+                    What is blood pressure?
+                </button>
+
+                <button class="suggestion">
+                    What does haemoglobin mean?
+                </button>
+
+            </div>
+
+
+            <!-- Chat Input -->
+            <div class="chat-input-area">
+
+                <input
+                    type="text"
+                    id="userMessage"
+                    placeholder="Type your health-related question..."
+                >
+
+                <button id="sendButton">
+                    Send
+                </button>
+
+            </div>
+
+
+            <label class="privacy-consent">
+                <input type="checkbox" id="aiConsent">
+                I agree to send this non-identifying text to Google Gemini through Clinova’s backend. I will not enter names, contact details, IDs, or real patient records.
+            </label>
+
+            <p class="medical-disclaimer">
+                Educational information only; not a diagnosis or treatment plan. The free Gemini API tier may use submitted content to improve Google products. Use synthetic questions only in this demo.
+            </p>
+
+        </section>
+
+
+        <footer>
+            <p>Clinova &copy; 2026. All rights reserved.</p>
+        </footer>
+
+    </main>
+
+</div>
+
+
+<script src="js/assistant.js"></script>
+
+</body>
+</html>

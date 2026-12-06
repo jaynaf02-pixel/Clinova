@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinova | Medical Records</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="brand">
+            <h2>Clinova</h2>
+            <p>Your Health Companion</p>
+        </div>
+
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="records.html" class="active">Medical Records</a>
+            <a href="assistant.html">AI Assistant</a>
+            <a href="profile.html">My Profile</a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <h3>Medical Records</h3>
+            <p>Welcome, Patient!</p>
+        </header>
+
+        <section class="page-heading">
+            <h1>Your Medical Records</h1>
+            <p>Store and organise your important health documents in one place.</p>
+        </section>
+
+        <!-- Upload Section -->
+        <section class="upload-section">
+            <h2>Upload a Medical Record</h2>
+            <p>Select a medical report, prescription or scan from your device.</p>
+
+            <div class="upload-box">
+                <div class="upload-icon">📄</div>
+                <h3>Choose a file to upload</h3>
+                <p>PDF, JPG or PNG files</p>
+
+                <input type="file" id="recordFile"
+                    accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png"
+                    aria-label="Choose a PDF, JPG or PNG medical record">
+
+                <button type="button" id="uploadButton">
+                    Upload Record
+                </button>
+
+                <p id="uploadMessage" role="status" aria-live="polite"></p>
+            </div>
+        </section>
+
+        <!-- Search Section -->
+        <section class="records-section">
+            <div class="records-heading">
+                <h2>Recent Records</h2>
+
+                <input
+                    type="search"
+                    id="searchRecords"
+                    placeholder="Search medical records..."
+                >
+            </div>
+
+            <div class="record-list" id="recordList">
+
+                <article class="record-item">
+                    <div>
+                        <h3>Blood Test Report</h3>
+                        <p>Category: Laboratory Report</p>
+                        <small>Sample record</small>
+                    </div>
+                    <span class="record-tag">PDF</span>
+                </article>
+
+                <article class="record-item">
+                    <div>
+                        <h3>Doctor's Prescription</h3>
+                        <p>Category: Prescription</p>
+                        <small>Sample record</small>
+                    </div>
+                    <span class="record-tag">PDF</span>
+                </article>
+
+                <article class="record-item">
+                    <div>
+                        <h3>Chest X-Ray</h3>
+                        <p>Category: Scan</p>
+                        <small>Sample record</small>
+                    </div>
+                    <span class="record-tag">JPG</span>
+                </article>
+
+            </div>
+        </section>
+
+        <footer>
+            <p>Clinova &copy; 2026. All rights reserved.</p>
+        </footer>
+
+    </main>
+</div>
+
+<script src="js/records.js"></script>
+
+</body>
+</html>
